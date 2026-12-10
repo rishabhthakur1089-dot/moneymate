@@ -108,3 +108,79 @@ button:disabled {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Optional original dark-purple MoneyMate theme, enabled by the dashboard toggle. */
+:root[data-moneymate-theme="original"] {
+  color-scheme: dark;
+  --background: #080910;
+  --foreground: #F8FAFC;
+  --surface: #151521;
+  --surface-raised: #1B1A2A;
+  --surface-input: #11111C;
+  --muted: #A1A1B5;
+  --muted-soft: #77778F;
+  --border: rgba(255, 255, 255, 0.10);
+  --accent: #A855F7;
+  --accent-strong: #9333EA;
+  --ring: rgba(168, 85, 247, 0.45);
+}
+
+:root[data-moneymate-theme="original"] body {
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(168, 85, 247, 0.12), transparent 34rem),
+    radial-gradient(ellipse at 94% 8%, rgba(217, 70, 239, 0.08), transparent 30rem),
+    #080910;
+  color: #F8FAFC;
+}
+
+:root[data-moneymate-theme="original"] main {
+  background-color: #080910 !important;
+  color: #F8FAFC !important;
+}
+
+:root[data-moneymate-theme="original"] main > div > section {
+  background-color: #151521 !important;
+  border-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+:root[data-moneymate-theme="original"] main > div > section:first-of-type {
+  background-color: #151521 !important;
+}
+
+:root[data-moneymate-theme="original"] main h1,
+:root[data-moneymate-theme="original"] main h2,
+:root[data-moneymate-theme="original"] main h3,
+:root[data-moneymate-theme="original"] main label {
+  color: #F8FAFC;
+}
+
+:root[data-moneymate-theme="original"] main p,
+:root[data-moneymate-theme="original"] main span {
+  color: #C4C4D4;
+}
+
+:root[data-moneymate-theme="original"] main input,
+:root[data-moneymate-theme="original"] main select,
+:root[data-moneymate-theme="original"] main textarea {
+  background-color: #11111C !important;
+  color: #F8FAFC !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+:root[data-moneymate-theme="original"] main button {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+:root[data-moneymate-theme="original"] main button:hover {
+  filter: brightness(1.12);
+}
+
+:root[data-moneymate-theme="original"] main > div > section h2,
+:root[data-moneymate-theme="original"] main > div > section h3 {
+  color: #F8FAFC !important;
+}
+
+:root[data-moneymate-theme="original"] main > div > section p {
+  color: #A1A1B5;
+}
