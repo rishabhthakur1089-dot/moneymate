@@ -546,17 +546,17 @@ export default function Dashboard() {
   );
 
   const card =
-    "rounded-3xl border border-white/[0.07] bg-[#11131b] shadow-xl shadow-black/20";
+    "rounded-3xl border border-[#2A0F0D]/15 bg-[#FFF9F1] shadow-xl shadow-[#2A0F0D]/[0.06]";
 
   const input =
-    "w-full rounded-xl border border-white/10 bg-[#0b0d14] p-3 text-sm text-white outline-none transition placeholder:text-gray-600 focus:border-violet-500";
+    "w-full rounded-xl border border-[#2A0F0D]/15 bg-[#FFFDF9] p-3 text-sm text-[#2A0F0D] outline-none transition placeholder:text-[#9A7C70] focus:border-[#8E2A2C]";
 
   if (loading) {
     return (
-      <main className="flex min-h-screen items-center justify-center bg-[#080910] text-white">
+      <main className="flex min-h-screen items-center justify-center bg-[#F8F1E7] text-[#2A0F0D]">
         <div className="text-center">
-          <div className="mx-auto mb-4 h-10 w-10 animate-spin rounded-full border-4 border-violet-500/20 border-t-violet-500" />
-          <p className="font-semibold text-gray-300">
+          <div className="mx-auto mb-4 h-10 w-10 animate-spin rounded-full border-4 border-[#8E2A2C]/20 border-t-[#8E2A2C]" />
+          <p className="font-semibold text-[#5E4038]">
             Loading MoneyMate...
           </p>
         </div>
@@ -565,35 +565,35 @@ export default function Dashboard() {
   }
 
   return (
-    <main className="min-h-screen bg-[#080910] text-white selection:bg-violet-500/30">
+    <main className="min-h-screen bg-[#F8F1E7] text-[#2A0F0D] selection:bg-[#8E2A2C]/30">
       <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
         {/* Header */}
         <header className="mb-8 flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-500 to-fuchsia-600 text-2xl shadow-lg shadow-violet-500/20">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[#8E2A2C] to-[#2A0F0D] text-2xl shadow-lg shadow-[#8E2A2C]/10">
               💸
             </div>
             <div>
               <h1 className="text-2xl font-black tracking-tight">
-                Money<span className="text-violet-400">Mate</span>
+                Money<span className="text-[#8E2A2C]">Mate</span>
               </h1>
-              <p className="text-xs text-gray-500">
+              <p className="text-xs text-[#795E55]">
                 Your money. Your future.
               </p>
             </div>
           </div>
 
           <div className="flex items-center gap-3">
-            <div className="hidden max-w-48 items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 sm:flex">
+            <div className="hidden max-w-48 items-center gap-2 rounded-full border border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.04] px-4 py-2 sm:flex">
               <span className="h-2 w-2 rounded-full bg-emerald-400" />
-              <span className="truncate text-xs text-gray-400">
+              <span className="truncate text-xs text-[#795E55]">
                 {email}
               </span>
             </div>
 
             <button
               onClick={logout}
-              className="rounded-xl border border-white/10 bg-white/[0.05] px-4 py-2 text-sm font-semibold text-gray-300 transition hover:border-rose-500/30 hover:bg-rose-500/10 hover:text-rose-300"
+              className="rounded-xl border border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.04] px-4 py-2 text-sm font-semibold text-[#5E4038] transition hover:border-rose-500/30 hover:bg-rose-500/10 hover:text-rose-300"
             >
               Log out ↗
             </button>
@@ -602,13 +602,13 @@ export default function Dashboard() {
 
         {/* Welcome */}
         <div className="mb-6">
-          <p className="text-sm font-medium text-violet-400">
+          <p className="text-sm font-medium text-[#8E2A2C]">
             YOUR FINANCIAL SPACE
           </p>
           <h2 className="mt-1 text-3xl font-black tracking-tight sm:text-4xl">
-            Welcome back<span className="text-violet-400">.</span>
+            Welcome back<span className="text-[#8E2A2C]">.</span>
           </h2>
-          <p className="mt-2 text-sm text-gray-500">
+          <p className="mt-2 text-sm text-[#795E55]">
             Here's what's happening with your money.
           </p>
         </div>
@@ -619,28 +619,28 @@ export default function Dashboard() {
           <div className="relative">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
-                <p className="text-xs font-bold tracking-[0.2em] text-fuchsia-300">
+                <p className="text-xs font-bold tracking-[0.2em] text-[#8E2A2C]">
                   YOUR MONEY JOURNEY
                 </p>
                 <h2 className="mt-1 text-xl font-black">Level {currentLevel} · Money Explorer</h2>
-                <p className="mt-1 text-xs text-gray-500">
+                <p className="mt-1 text-xs text-[#795E55]">
                   Earn XP by checking in and recording your money activity.
                 </p>
               </div>
-              <div className="rounded-2xl border border-violet-400/20 bg-violet-400/10 px-4 py-3 text-right">
-                <p className="text-2xl font-black text-violet-200">{currentXp} XP</p>
-                <p className="text-[11px] text-gray-400">Total experience</p>
+              <div className="rounded-2xl border border-[#8E2A2C]/20 bg-[#8E2A2C]/10 px-4 py-3 text-right">
+                <p className="text-2xl font-black text-[#6F1D20]">{currentXp} XP</p>
+                <p className="text-[11px] text-[#795E55]">Total experience</p>
               </div>
             </div>
 
             <div className="mt-5">
               <div className="mb-2 flex items-center justify-between text-xs">
-                <span className="font-semibold text-gray-300">Progress to level {currentLevel + 1}</span>
-                <span className="text-violet-300">{xpWithinLevel}/100 XP</span>
+                <span className="font-semibold text-[#5E4038]">Progress to level {currentLevel + 1}</span>
+                <span className="text-[#8E2A2C]">{xpWithinLevel}/100 XP</span>
               </div>
-              <div className="h-3 overflow-hidden rounded-full bg-white/[0.07]">
+              <div className="h-3 overflow-hidden rounded-full bg-[#2A0F0D]/[0.06]">
                 <div
-                  className="h-full rounded-full bg-gradient-to-r from-violet-500 to-fuchsia-400 transition-all duration-700"
+                  className="h-full rounded-full bg-gradient-to-r from-[#8E2A2C] to-[#B66B60] transition-all duration-700"
                   style={{ width: `${xpWithinLevel}%` }}
                 />
               </div>
@@ -650,19 +650,19 @@ export default function Dashboard() {
               <div className="rounded-2xl border border-orange-400/15 bg-orange-400/[0.06] p-3">
                 <p className="text-xl">🔥</p>
                 <p className="mt-1 text-xl font-black text-orange-200">{playerStats?.current_streak ?? 0} days</p>
-                <p className="text-xs text-gray-500">Current streak</p>
+                <p className="text-xs text-[#795E55]">Current streak</p>
               </div>
               <div className="rounded-2xl border border-amber-400/15 bg-amber-400/[0.06] p-3">
                 <p className="text-xl">🏅</p>
                 <p className="mt-1 text-xl font-black text-amber-200">{playerStats?.longest_streak ?? 0} days</p>
-                <p className="text-xs text-gray-500">Best streak</p>
+                <p className="text-xs text-[#795E55]">Best streak</p>
               </div>
-              <div className="col-span-2 rounded-2xl border border-violet-400/15 bg-violet-400/[0.06] p-3 sm:col-span-1">
+              <div className="col-span-2 rounded-2xl border border-[#8E2A2C]/15 bg-[#8E2A2C]/[0.06] p-3 sm:col-span-1">
                 <p className="text-xl">🎖️</p>
-                <p className="mt-1 text-xl font-black text-violet-200">
+                <p className="mt-1 text-xl font-black text-[#6F1D20]">
                   {achievements.length}/{achievementDefinitions.length}
                 </p>
-                <p className="text-xs text-gray-500">Badges unlocked</p>
+                <p className="text-xs text-[#795E55]">Badges unlocked</p>
               </div>
             </div>
 
@@ -675,7 +675,7 @@ export default function Dashboard() {
             <div className="mt-5">
               <div className="mb-3 flex items-center justify-between">
                 <h3 className="font-bold">Achievement badges</h3>
-                <span className="text-xs text-gray-500">Keep collecting!</span>
+                <span className="text-xs text-[#795E55]">Keep collecting!</span>
               </div>
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
                 {achievementDefinitions.map((item) => {
@@ -685,15 +685,15 @@ export default function Dashboard() {
                       key={item.key}
                       className={`rounded-2xl border p-3 ${unlocked
                           ? "border-amber-300/20 bg-amber-300/[0.07]"
-                          : "border-white/[0.06] bg-white/[0.02] opacity-60"
+                          : "border-[#2A0F0D]/10 bg-white/[0.02] opacity-60"
                         }`}
                       title={item.description}
                     >
                       <p className="text-2xl">{unlocked ? item.icon : "🔒"}</p>
-                      <p className={`mt-2 text-xs font-bold ${unlocked ? "text-amber-200" : "text-gray-400"}`}>
+                      <p className={`mt-2 text-xs font-bold ${unlocked ? "text-amber-200" : "text-[#795E55]"}`}>
                         {item.title}
                       </p>
-                      <p className="mt-1 text-[10px] leading-4 text-gray-500">
+                      <p className="mt-1 text-[10px] leading-4 text-[#795E55]">
                         {item.description}
                       </p>
                     </div>
@@ -705,13 +705,13 @@ export default function Dashboard() {
         </section>
 
         {/* Balance card */}
-        <section className="relative mb-6 overflow-hidden rounded-[2rem] border border-violet-400/20 bg-gradient-to-br from-[#25144b] via-[#17132f] to-[#101522] p-6 shadow-2xl shadow-violet-950/40 sm:p-9">
-          <div className="pointer-events-none absolute -right-20 -top-28 h-72 w-72 rounded-full bg-violet-500/20 blur-[80px]" />
+        <section className="relative mb-6 overflow-hidden rounded-[2rem] border border-[#8E2A2C]/20 bg-gradient-to-br from-[#25144b] via-[#17132f] to-[#101522] p-6 shadow-2xl shadow-violet-950/40 sm:p-9">
+          <div className="pointer-events-none absolute -right-20 -top-28 h-72 w-72 rounded-full bg-[#8E2A2C]/20 blur-[80px]" />
           <div className="pointer-events-none absolute -bottom-28 left-1/3 h-60 w-60 rounded-full bg-fuchsia-500/10 blur-[80px]" />
 
           <div className="relative">
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <p className="text-sm font-semibold text-violet-200">
+              <p className="text-sm font-semibold text-[#6F1D20]">
                 TOTAL BALANCE
               </p>
               <span className="rounded-full border border-emerald-400/20 bg-emerald-400/10 px-3 py-1 text-xs font-semibold text-emerald-300">
@@ -723,13 +723,13 @@ export default function Dashboard() {
               {money(balance)}
             </h3>
 
-            <p className="mt-3 text-sm text-violet-200/70">
+            <p className="mt-3 text-sm text-[#6F1D20]/70">
               Your income minus your expenses
             </p>
 
             <div className="mt-8 grid grid-cols-2 gap-3 sm:max-w-xl sm:gap-5">
-              <div className="rounded-2xl border border-white/10 bg-white/[0.07] p-4 backdrop-blur-md">
-                <div className="mb-2 flex items-center gap-2 text-sm text-gray-300">
+              <div className="rounded-2xl border border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.06] p-4 backdrop-blur-md">
+                <div className="mb-2 flex items-center gap-2 text-sm text-[#5E4038]">
                   <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-400/15 text-emerald-300">
                     ↗
                   </span>
@@ -740,8 +740,8 @@ export default function Dashboard() {
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-white/10 bg-white/[0.07] p-4 backdrop-blur-md">
-                <div className="mb-2 flex items-center gap-2 text-sm text-gray-300">
+              <div className="rounded-2xl border border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.06] p-4 backdrop-blur-md">
+                <div className="mb-2 flex items-center gap-2 text-sm text-[#5E4038]">
                   <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-rose-400/15 text-rose-300">
                     ↘
                   </span>
@@ -759,7 +759,7 @@ export default function Dashboard() {
         <section className="mb-8 grid gap-4 sm:grid-cols-3">
           <div className={`${card} p-5 transition hover:-translate-y-1 hover:border-emerald-400/20`}>
             <div className="flex items-center justify-between">
-              <p className="text-sm text-gray-400">Monthly income</p>
+              <p className="text-sm text-[#795E55]">Monthly income</p>
               <span className="rounded-xl bg-emerald-400/10 p-2 text-emerald-300">
                 ↗
               </span>
@@ -767,12 +767,12 @@ export default function Dashboard() {
             <p className="mt-4 text-2xl font-black text-emerald-300">
               {money(monthlyIncome)}
             </p>
-            <p className="mt-2 text-xs text-gray-600">This month</p>
+            <p className="mt-2 text-xs text-[#9A7C70]">This month</p>
           </div>
 
           <div className={`${card} p-5 transition hover:-translate-y-1 hover:border-rose-400/20`}>
             <div className="flex items-center justify-between">
-              <p className="text-sm text-gray-400">Monthly expenses</p>
+              <p className="text-sm text-[#795E55]">Monthly expenses</p>
               <span className="rounded-xl bg-rose-400/10 p-2 text-rose-300">
                 ↘
               </span>
@@ -780,32 +780,32 @@ export default function Dashboard() {
             <p className="mt-4 text-2xl font-black text-rose-300">
               {money(monthlyExpenses)}
             </p>
-            <p className="mt-2 text-xs text-gray-600">This month</p>
+            <p className="mt-2 text-xs text-[#9A7C70]">This month</p>
           </div>
 
-          <div className={`${card} p-5 transition hover:-translate-y-1 hover:border-violet-400/20`}>
+          <div className={`${card} p-5 transition hover:-translate-y-1 hover:border-[#8E2A2C]/20`}>
             <div className="flex items-center justify-between">
-              <p className="text-sm text-gray-400">Savings rate</p>
-              <span className="rounded-xl bg-violet-400/10 p-2 text-violet-300">
+              <p className="text-sm text-[#795E55]">Savings rate</p>
+              <span className="rounded-xl bg-[#8E2A2C]/10 p-2 text-[#8E2A2C]">
                 ✦
               </span>
             </div>
-            <p className="mt-4 text-2xl font-black text-violet-300">
+            <p className="mt-4 text-2xl font-black text-[#8E2A2C]">
               {savingsRate.toFixed(1)}%
             </p>
-            <p className="mt-2 text-xs text-gray-600">Based on all recorded activity</p>
+            <p className="mt-2 text-xs text-[#9A7C70]">Based on all recorded activity</p>
           </div>
         </section>
 
         {/* Analytics */}
         <div className="mb-4 flex items-center justify-between">
           <div>
-            <p className="text-xs font-bold tracking-[0.2em] text-violet-400">
+            <p className="text-xs font-bold tracking-[0.2em] text-[#8E2A2C]">
               YOUR ANALYTICS
             </p>
             <h2 className="mt-1 text-2xl font-black">Money overview</h2>
           </div>
-          <span className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-2 text-xs text-gray-400">
+          <span className="rounded-full border border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.04] px-3 py-2 text-xs text-[#795E55]">
             Last 6 months
           </span>
         </div>
@@ -814,11 +814,11 @@ export default function Dashboard() {
           {/* Monthly chart */}
           <div className={`${card} p-5 sm:p-6`}>
             <h3 className="text-lg font-bold">Income vs expenses</h3>
-            <p className="mt-1 text-xs text-gray-500">
+            <p className="mt-1 text-xs text-[#795E55]">
               Track your money movement over time
             </p>
 
-            <div className="mt-8 flex h-52 items-end justify-around gap-3 border-b border-white/[0.07] pb-2">
+            <div className="mt-8 flex h-52 items-end justify-around gap-3 border-b border-[#2A0F0D]/15 pb-2">
               {lastSixMonths.map((month, index) => (
                 <div
                   key={`${month.label}-${index}`}
@@ -852,7 +852,7 @@ export default function Dashboard() {
               {lastSixMonths.map((month, index) => (
                 <span
                   key={`${month.label}-${index}`}
-                  className="flex-1 text-center text-xs text-gray-500"
+                  className="flex-1 text-center text-xs text-[#795E55]"
                 >
                   {month.label}
                 </span>
@@ -860,11 +860,11 @@ export default function Dashboard() {
             </div>
 
             <div className="mt-6 flex justify-center gap-6">
-              <span className="flex items-center gap-2 text-xs text-gray-400">
+              <span className="flex items-center gap-2 text-xs text-[#795E55]">
                 <span className="h-2.5 w-2.5 rounded-sm bg-emerald-400" />
                 Income
               </span>
-              <span className="flex items-center gap-2 text-xs text-gray-400">
+              <span className="flex items-center gap-2 text-xs text-[#795E55]">
                 <span className="h-2.5 w-2.5 rounded-sm bg-rose-400" />
                 Expenses
               </span>
@@ -874,12 +874,12 @@ export default function Dashboard() {
           {/* Category breakdown */}
           <div className={`${card} p-5 sm:p-6`}>
             <h3 className="text-lg font-bold">Spending breakdown</h3>
-            <p className="mt-1 text-xs text-gray-500">
+            <p className="mt-1 text-xs text-[#795E55]">
               Where your money goes
             </p>
 
             {categoryTotals.length === 0 ? (
-              <div className="flex h-56 items-center justify-center text-center text-sm text-gray-500">
+              <div className="flex h-56 items-center justify-center text-center text-sm text-[#795E55]">
                 No expenses yet.
                 <br />
                 Add a transaction to see your breakdown.
@@ -889,16 +889,16 @@ export default function Dashboard() {
                 {categoryTotals.map((item) => (
                   <div key={item.name}>
                     <div className="mb-2 flex items-center justify-between gap-3">
-                      <span className="text-sm font-medium text-gray-300">
+                      <span className="text-sm font-medium text-[#5E4038]">
                         {emojis[item.name]} {item.name}
                       </span>
-                      <span className="text-sm font-bold text-white">
+                      <span className="text-sm font-bold text-[#2A0F0D]">
                         {money(item.amount)}
                       </span>
                     </div>
                     <div className="h-2.5 overflow-hidden rounded-full bg-white/[0.06]">
                       <div
-                        className="h-full rounded-full bg-gradient-to-r from-violet-600 to-fuchsia-400 shadow-lg shadow-violet-500/20 transition-all duration-700"
+                        className="h-full rounded-full bg-gradient-to-r from-[#8E2A2C] to-[#B66B60] shadow-lg shadow-[#8E2A2C]/10 transition-all duration-700"
                         style={{
                           width: `${(item.amount / maxCategory) * 100}%`,
                         }}
@@ -912,23 +912,23 @@ export default function Dashboard() {
         </section>
 
         {/* AI insight */}
-        <section className="relative mb-8 overflow-hidden rounded-3xl border border-violet-400/20 bg-gradient-to-r from-[#21133d] to-[#151324] p-6">
-          <div className="pointer-events-none absolute -right-10 -top-20 h-52 w-52 rounded-full bg-violet-500/20 blur-[70px]" />
+        <section className="relative mb-8 overflow-hidden rounded-3xl border border-[#8E2A2C]/20 bg-gradient-to-r from-[#F2E8DA] to-[#FFF9F1] p-6">
+          <div className="pointer-events-none absolute -right-10 -top-20 h-52 w-52 rounded-full bg-[#8E2A2C]/20 blur-[70px]" />
           <div className="relative flex items-start gap-4">
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-violet-400/15 text-2xl">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#8E2A2C]/15 text-2xl">
               💡
             </div>
             <div>
-              <p className="text-xs font-bold tracking-[0.18em] text-violet-300">
+              <p className="text-xs font-bold tracking-[0.18em] text-[#8E2A2C]">
                 MONEY MATE INSIGHT
               </p>
               <h3 className="mt-2 text-lg font-bold">
                 A little money wisdom
               </h3>
-              <p className="mt-2 text-sm leading-6 text-gray-300">
+              <p className="mt-2 text-sm leading-6 text-[#5E4038]">
                 {insights}
               </p>
-              <p className="mt-3 text-xs text-gray-500">
+              <p className="mt-3 text-xs text-[#795E55]">
                 Based on your recorded transactions, not financial advice.
               </p>
             </div>
@@ -937,7 +937,7 @@ export default function Dashboard() {
 
         {/* Forms */}
         <div className="mb-4">
-          <p className="text-xs font-bold tracking-[0.2em] text-violet-400">
+          <p className="text-xs font-bold tracking-[0.2em] text-[#8E2A2C]">
             MONEY MANAGEMENT
           </p>
           <h2 className="mt-1 text-2xl font-black">Manage your money</h2>
@@ -947,12 +947,12 @@ export default function Dashboard() {
           {/* Add transaction */}
           <div className={`${card} p-5 sm:p-6`}>
             <div className="mb-6 flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-violet-500/15 text-xl">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#8E2A2C]/15 text-xl">
                 ✨
               </div>
               <div>
                 <h3 className="font-bold">Add transaction</h3>
-                <p className="text-xs text-gray-500">
+                <p className="text-xs text-[#795E55]">
                   Record your money activity
                 </p>
               </div>
@@ -965,7 +965,7 @@ export default function Dashboard() {
                   onClick={() => setType("expense")}
                   className={`rounded-xl border p-3 text-sm font-bold transition ${type === "expense"
                       ? "border-rose-400/30 bg-rose-400/10 text-rose-300"
-                      : "border-white/10 bg-white/[0.03] text-gray-500 hover:bg-white/[0.06]"
+                      : "border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.03] text-[#795E55] hover:bg-[#2A0F0D]/[0.06]"
                     }`}
                 >
                   ↘ Expense
@@ -975,7 +975,7 @@ export default function Dashboard() {
                   onClick={() => setType("income")}
                   className={`rounded-xl border p-3 text-sm font-bold transition ${type === "income"
                       ? "border-emerald-400/30 bg-emerald-400/10 text-emerald-300"
-                      : "border-white/10 bg-white/[0.03] text-gray-500 hover:bg-white/[0.06]"
+                      : "border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.03] text-[#795E55] hover:bg-[#2A0F0D]/[0.06]"
                     }`}
                 >
                   ↗ Income
@@ -1007,7 +1007,7 @@ export default function Dashboard() {
                 className={input}
               >
                 {categories.map((cat) => (
-                  <option key={cat} value={cat} className="bg-[#11131b]">
+                  <option key={cat} value={cat} className="bg-[#FFF9F1]">
                     {emojis[cat]} {cat}
                   </option>
                 ))}
@@ -1024,13 +1024,13 @@ export default function Dashboard() {
               <button
                 type="submit"
                 disabled={saving}
-                className="w-full rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 p-3 font-bold text-white shadow-lg shadow-violet-900/30 transition hover:brightness-110 disabled:opacity-50"
+                className="w-full rounded-xl bg-gradient-to-r from-[#8E2A2C] to-[#2A0F0D] p-3 font-bold text-[#2A0F0D] shadow-lg shadow-[#2A0F0D]/10 transition hover:brightness-110 disabled:opacity-50"
               >
                 {saving ? "Saving..." : "+ Add transaction"}
               </button>
 
               {message && (
-                <p className="rounded-xl border border-white/10 bg-white/[0.04] p-3 text-sm text-gray-300">
+                <p className="rounded-xl border border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.04] p-3 text-sm text-[#5E4038]">
                   {message}
                 </p>
               )}
@@ -1040,23 +1040,23 @@ export default function Dashboard() {
           {/* Receipt scanner */}
           <div className={`${card} p-5 sm:p-6`}>
             <div className="mb-6 flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-fuchsia-500/15 text-xl">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#8E2A2C]/[0.10] text-xl">
                 🤖
               </div>
               <div>
                 <h3 className="font-bold">AI receipt scanner</h3>
-                <p className="text-xs text-gray-500">
+                <p className="text-xs text-[#795E55]">
                   Powered by Gemini
                 </p>
               </div>
             </div>
 
-            <label className="flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-violet-400/25 bg-violet-500/[0.05] p-7 text-center transition hover:border-violet-400/50 hover:bg-violet-500/10">
+            <label className="flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-[#8E2A2C]/25 bg-[#8E2A2C]/[0.05] p-7 text-center transition hover:border-[#8E2A2C]/50 hover:bg-[#8E2A2C]/10">
               <span className="text-4xl">📸</span>
-              <span className="mt-3 text-sm font-bold text-violet-300">
+              <span className="mt-3 text-sm font-bold text-[#8E2A2C]">
                 Choose receipt image
               </span>
-              <span className="mt-2 text-xs text-gray-500">
+              <span className="mt-2 text-xs text-[#795E55]">
                 JPG, PNG or WebP · Maximum 5 MB
               </span>
               <input
@@ -1068,7 +1068,7 @@ export default function Dashboard() {
             </label>
 
             {receiptPreview && (
-              <div className="relative mt-4 rounded-2xl border border-white/10 bg-black/20 p-3">
+              <div className="relative mt-4 rounded-2xl border border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.04] p-3">
                 <img
                   src={receiptPreview}
                   alt="Receipt preview"
@@ -1077,7 +1077,7 @@ export default function Dashboard() {
                 <button
                   type="button"
                   onClick={clearReceipt}
-                  className="mt-3 w-full rounded-lg border border-white/10 bg-white/[0.05] p-2 text-xs font-semibold text-gray-300 hover:bg-white/10"
+                  className="mt-3 w-full rounded-lg border border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.04] p-2 text-xs font-semibold text-[#5E4038] hover:bg-[#2A0F0D]/[0.06]"
                 >
                   Remove receipt
                 </button>
@@ -1087,18 +1087,18 @@ export default function Dashboard() {
             <button
               onClick={scanReceipt}
               disabled={!receipt || scanning}
-              className="mt-4 w-full rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 p-3 font-bold text-white shadow-lg shadow-violet-900/30 transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-40"
+              className="mt-4 w-full rounded-xl bg-gradient-to-r from-[#8E2A2C] to-[#2A0F0D] p-3 font-bold text-[#2A0F0D] shadow-lg shadow-[#2A0F0D]/10 transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-40"
             >
               {scanning ? "✨ Scanning receipt..." : "✦ Scan with AI"}
             </button>
 
             {scanMessage && (
-              <p className="mt-3 rounded-xl border border-white/10 bg-white/[0.04] p-3 text-sm text-gray-300">
+              <p className="mt-3 rounded-xl border border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.04] p-3 text-sm text-[#5E4038]">
                 {scanMessage}
               </p>
             )}
 
-            <p className="mt-4 text-xs leading-5 text-gray-600">
+            <p className="mt-4 text-xs leading-5 text-[#9A7C70]">
               AI results may contain mistakes. Review the details in the
               transaction form before saving.
             </p>
@@ -1107,9 +1107,9 @@ export default function Dashboard() {
 
         {/* Transactions */}
         <section className={`${card} overflow-hidden`}>
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/[0.07] p-5 sm:p-6">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#2A0F0D]/15 p-5 sm:p-6">
             <div>
-              <p className="text-xs font-bold tracking-[0.15em] text-violet-400">
+              <p className="text-xs font-bold tracking-[0.15em] text-[#8E2A2C]">
                 YOUR ACTIVITY
               </p>
               <h2 className="mt-1 text-xl font-black">
@@ -1117,7 +1117,7 @@ export default function Dashboard() {
               </h2>
             </div>
 
-            <span className="rounded-full border border-violet-400/20 bg-violet-400/10 px-3 py-1.5 text-xs font-semibold text-violet-300">
+            <span className="rounded-full border border-[#8E2A2C]/20 bg-[#8E2A2C]/10 px-3 py-1.5 text-xs font-semibold text-[#8E2A2C]">
               {transactions.length} total
             </span>
           </div>
@@ -1125,10 +1125,10 @@ export default function Dashboard() {
           {transactions.length === 0 ? (
             <div className="p-12 text-center">
               <div className="text-4xl">🪙</div>
-              <p className="mt-3 font-semibold text-gray-300">
+              <p className="mt-3 font-semibold text-[#5E4038]">
                 No transactions yet
               </p>
-              <p className="mt-1 text-sm text-gray-600">
+              <p className="mt-1 text-sm text-[#9A7C70]">
                 Your money activity will appear here.
               </p>
             </div>
@@ -1137,17 +1137,17 @@ export default function Dashboard() {
               {transactions.slice(0, 20).map((transaction) => (
                 <div
                   key={transaction.id}
-                  className="flex items-center justify-between gap-3 p-4 transition hover:bg-white/[0.025] sm:px-6"
+                  className="flex items-center justify-between gap-3 p-4 transition hover:bg-[#2A0F0D]/[0.03] sm:px-6"
                 >
                   <div className="flex min-w-0 items-center gap-3">
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/[0.06] bg-white/[0.04] text-xl">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#2A0F0D]/10 bg-[#2A0F0D]/[0.04] text-xl">
                       {emojis[transaction.category] || "✨"}
                     </div>
                     <div className="min-w-0">
-                      <p className="truncate text-sm font-bold text-gray-200">
+                      <p className="truncate text-sm font-bold text-[#2A0F0D]">
                         {transaction.name}
                       </p>
-                      <p className="mt-1 text-xs text-gray-500">
+                      <p className="mt-1 text-xs text-[#795E55]">
                         {transaction.category} · {transaction.transaction_date}
                       </p>
                     </div>
@@ -1168,7 +1168,7 @@ export default function Dashboard() {
                       onClick={() => deleteTransaction(transaction.id)}
                       title="Delete transaction"
                       aria-label={`Delete ${transaction.name}`}
-                      className="rounded-lg border border-transparent px-2 py-2 text-gray-600 transition hover:border-rose-400/20 hover:bg-rose-400/10 hover:text-rose-300"
+                      className="rounded-lg border border-transparent px-2 py-2 text-[#9A7C70] transition hover:border-rose-400/20 hover:bg-rose-400/10 hover:text-rose-300"
                     >
                       ✕
                     </button>
@@ -1180,10 +1180,10 @@ export default function Dashboard() {
         </section>
 
         <footer className="py-10 text-center">
-          <p className="text-sm font-bold text-gray-500">
-            Money<span className="text-violet-400">Mate</span> 💚
+          <p className="text-sm font-bold text-[#795E55]">
+            Money<span className="text-[#8E2A2C]">Mate</span> 💚
           </p>
-          <p className="mt-2 text-xs text-gray-700">
+          <p className="mt-2 text-xs text-[#9A7C70]">
             Made for your financial future.
           </p>
         </footer>
