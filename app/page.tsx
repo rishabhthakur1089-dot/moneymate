@@ -83,6 +83,17 @@ export default function Dashboard() {
   const [playerStats, setPlayerStats] = useState<PlayerStats | null>(null);
   const [achievements, setAchievements] = useState<Achievement[]>([]);
   const [gameMessage, setGameMessage] = useState("");
+  const [originalTheme, setOriginalTheme] = useState(false);
+
+  useEffect(() => {
+    const savedTheme = window.localStorage.getItem("moneymate-theme");
+    if (savedTheme === "original") setOriginalTheme(true);
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.dataset.moneymateTheme = originalTheme ? "original" : "cream";
+    window.localStorage.setItem("moneymate-theme", originalTheme ? "original" : "cream");
+  }, [originalTheme]);
 
   const [name, setName] = useState("");
   const [amount, setAmount] = useState("");
@@ -583,7 +594,16 @@ export default function Dashboard() {
             </div>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-3">
+            <button
+              type="button"
+              onClick={() => setOriginalTheme((current) => !current)}
+              aria-label={originalTheme ? "Switch to cream theme" : "Switch to original dark theme"}
+              aria-pressed={originalTheme}
+              className="rounded-xl border border-[#8E2A2C]/25 bg-[#8E2A2C]/[0.08] px-3 py-2 text-sm font-bold text-[#8E2A2C] shadow-sm transition hover:bg-[#8E2A2C]/15 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8E2A2C]"
+            >
+              {originalTheme ? "☀️ Cream theme" : "🌙 Original theme"}
+            </button>
             <div className="hidden max-w-48 items-center gap-2 rounded-full border border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.04] px-4 py-2 sm:flex">
               <span className="h-2 w-2 rounded-full bg-emerald-400" />
               <span className="truncate text-xs text-[#795E55]">
