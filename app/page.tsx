@@ -705,49 +705,49 @@ export default function Dashboard() {
         </section>
 
         {/* Balance card */}
-        <section className="relative mb-6 overflow-hidden rounded-[2rem] border border-[#8E2A2C]/20 bg-gradient-to-br from-[#25144b] via-[#17132f] to-[#101522] p-6 shadow-2xl shadow-violet-950/40 sm:p-9">
-          <div className="pointer-events-none absolute -right-20 -top-28 h-72 w-72 rounded-full bg-[#8E2A2C]/20 blur-[80px]" />
-          <div className="pointer-events-none absolute -bottom-28 left-1/3 h-60 w-60 rounded-full bg-fuchsia-500/10 blur-[80px]" />
+        <section className="relative mb-6 overflow-hidden rounded-[2rem] border border-[#2A0F0D]/15 bg-gradient-to-br from-[#F2E8DA] via-[#F8F1E7] to-[#FFF9F1] p-6 shadow-xl shadow-[#2A0F0D]/[0.08] sm:p-9">
+          <div className="pointer-events-none absolute -right-20 -top-28 h-72 w-72 rounded-full bg-[#8E2A2C]/[0.07] blur-[80px]" />
+          <div className="pointer-events-none absolute -bottom-28 left-1/3 h-60 w-60 rounded-full bg-[#D8B9A8]/[0.20] blur-[80px]" />
 
           <div className="relative">
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <p className="text-sm font-semibold text-[#6F1D20]">
+              <p className="text-sm font-bold tracking-wide text-[#795E55]">
                 TOTAL BALANCE
               </p>
-              <span className="rounded-full border border-emerald-400/20 bg-emerald-400/10 px-3 py-1 text-xs font-semibold text-emerald-300">
+              <span className="rounded-full border border-[#52765A]/25 bg-[#52765A]/10 px-3 py-1 text-xs font-bold text-[#315B3B]">
                 ● Live overview
               </span>
             </div>
 
-            <h3 className="mt-4 break-words text-4xl font-black tracking-tight sm:text-6xl">
+            <h3 className="mt-4 break-words text-4xl font-black tracking-tight text-[#2A0F0D] sm:text-6xl">
               {money(balance)}
             </h3>
 
-            <p className="mt-3 text-sm text-[#6F1D20]/70">
+            <p className="mt-3 text-sm font-medium text-[#795E55]">
               Your income minus your expenses
             </p>
 
             <div className="mt-8 grid grid-cols-2 gap-3 sm:max-w-xl sm:gap-5">
-              <div className="rounded-2xl border border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.06] p-4 backdrop-blur-md">
-                <div className="mb-2 flex items-center gap-2 text-sm text-[#5E4038]">
-                  <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-400/15 text-emerald-300">
+              <div className="rounded-2xl border border-[#2A0F0D]/10 bg-white/70 p-4 shadow-sm backdrop-blur-md">
+                <div className="mb-2 flex items-center gap-2 text-sm font-semibold text-[#795E55]">
+                  <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#52765A]/10 text-[#315B3B]">
                     ↗
                   </span>
                   Income
                 </div>
-                <p className="break-words text-xl font-bold text-emerald-300 sm:text-2xl">
+                <p className="break-words text-xl font-black text-[#276749] sm:text-2xl">
                   {money(income)}
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-[#2A0F0D]/15 bg-[#2A0F0D]/[0.06] p-4 backdrop-blur-md">
-                <div className="mb-2 flex items-center gap-2 text-sm text-[#5E4038]">
-                  <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-rose-400/15 text-rose-300">
+              <div className="rounded-2xl border border-[#2A0F0D]/10 bg-white/70 p-4 shadow-sm backdrop-blur-md">
+                <div className="mb-2 flex items-center gap-2 text-sm font-semibold text-[#795E55]">
+                  <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#A83232]/10 text-[#9B2C36]">
                     ↘
                   </span>
                   Expenses
                 </div>
-                <p className="break-words text-xl font-bold text-rose-300 sm:text-2xl">
+                <p className="break-words text-xl font-black text-[#9B2C36] sm:text-2xl">
                   {money(expenses)}
                 </p>
               </div>
