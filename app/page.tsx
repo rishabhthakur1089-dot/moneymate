@@ -88,7 +88,8 @@ export default function Dashboard() {
   const [amount, setAmount] = useState("");
   const [type, setType] = useState<"income" | "expense">("expense");
   const [category, setCategory] = useState("Food");
-  const [transactionDate, setTransactionDate] = useState(localDate());
+  const [today, setToday] = useState("");
+  const [transactionDate, setTransactionDate] = useState("");
 
   const [saving, setSaving] = useState(false);
   const [message, setMessage] = useState("");
@@ -99,6 +100,10 @@ export default function Dashboard() {
   const [scanMessage, setScanMessage] = useState("");
 
   useEffect(() => {
+    const todayValue = localDate();
+    setToday(todayValue);
+    setTransactionDate(todayValue);
+
     async function loadDashboard() {
       const {
         data: { user },
@@ -209,7 +214,7 @@ export default function Dashboard() {
   const savingsRate =
     income > 0 ? Math.max(0, ((income - expenses) / income) * 100) : 0;
 
-  const currentMonth = localDate().slice(0, 7);
+  const currentMonth = today.slice(0, 7);
 
   const thisMonthTransactions = transactions.filter(
     (t) => t.transaction_date?.slice(0, 7) === currentMonth
@@ -239,7 +244,7 @@ export default function Dashboard() {
   );
 
   const lastSixMonths = Array.from({ length: 6 }, (_, index) => {
-    const date = new Date();
+    const date = new Date(`${today || "2000-01-01"}T12:00:00`);
     date.setDate(1);
     date.setMonth(date.getMonth() - (5 - index));
 
