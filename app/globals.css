@@ -1,22 +1,22 @@
 @import "tailwindcss";
 
-/* MoneyMate dark theme — shared design tokens */
+/* MoneyMate — Morello-inspired chocolate, cream and cherry palette */
 :root {
-  color-scheme: dark;
-  --background: #080910;
-  --foreground: #f8fafc;
-  --surface: #11131b;
-  --surface-raised: #171925;
-  --surface-input: #0b0d14;
-  --muted: #9ca3af;
-  --muted-soft: #6b7280;
-  --border: rgba(255, 255, 255, 0.09);
-  --accent: #8b5cf6;
-  --accent-strong: #7c3aed;
-  --accent-secondary: #d946ef;
-  --success: #34d399;
-  --danger: #fb7185;
-  --ring: rgba(167, 139, 250, 0.55);
+  color-scheme: light;
+  --background: #F8F1E7;
+  --foreground: #2A0F0D;
+  --surface: #F2E8DA;
+  --surface-raised: #FFF9F1;
+  --surface-input: #FFFDF9;
+  --muted: #795E55;
+  --muted-soft: #9A7C70;
+  --border: rgba(42, 15, 13, 0.13);
+  --accent: #8E2A2C;
+  --accent-strong: #6F1D20;
+  --accent-secondary: #2A0F0D;
+  --success: #52765A;
+  --danger: #A83232;
+  --ring: rgba(142, 42, 44, 0.38);
 }
 
 @theme inline {
@@ -37,7 +37,7 @@
 html {
   min-height: 100%;
   background: var(--background);
-  color-scheme: dark;
+  color-scheme: light;
   scroll-behavior: smooth;
 }
 
@@ -45,8 +45,8 @@ body {
   min-height: 100vh;
   margin: 0;
   background:
-    radial-gradient(ellipse at 12% 0%, rgba(124, 58, 237, 0.10), transparent 34rem),
-    radial-gradient(ellipse at 92% 8%, rgba(217, 70, 239, 0.06), transparent 30rem),
+    radial-gradient(ellipse at 10% 0%, rgba(142, 42, 44, 0.075), transparent 34rem),
+    radial-gradient(ellipse at 94% 8%, rgba(42, 15, 13, 0.055), transparent 30rem),
     var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
@@ -55,8 +55,8 @@ body {
 }
 
 ::selection {
-  color: #ffffff;
-  background: rgba(139, 92, 246, 0.45);
+  color: #FFF9F1;
+  background: rgba(142, 42, 44, 0.78);
 }
 
 :focus-visible {
@@ -85,17 +85,17 @@ button:disabled {
 }
 
 ::-webkit-scrollbar-track {
-  background: #080910;
+  background: #F2E8DA;
 }
 
 ::-webkit-scrollbar-thumb {
-  border: 2px solid #080910;
+  border: 2px solid #F2E8DA;
   border-radius: 999px;
-  background: #343044;
+  background: #A98275;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #6d4bb8;
+  background: #8E2A2C;
 }
 
 @media (prefers-reduced-motion: reduce) {
